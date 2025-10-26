@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ore_pa3</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="title_activity_cities_maps">CitiesMapsActivity</string>
+</resources>
